@@ -1,0 +1,154 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --color-frame: var(--frame);
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --shadow-card: 0 1px 2px var(--shadow), 0 12px 28px -14px var(--shadow);
+  --shadow-float: 0 24px 60px -24px var(--shadow);
+  --animate-appear: appear 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-trace: trace 1.4s 0.3s ease-out both;
+  --animate-reading: reading 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes trace {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes reading {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(1.5rem);
+  }
+}
+
+:root {
+  color-scheme: light;
+  font-size: 17px;
+  --frame: #0b1236;
+  --page: #f4f6ff;
+  --panel: #ffffff;
+  --soft: #e8edff;
+  --line: #d3dbf5;
+  --ink: #10173d;
+  --muted: #4c577f;
+  --primary: #2447e5;
+  --accent: #6930dc;
+  --danger: #c5183d;
+  --success: #08754d;
+  --shadow: rgb(20 32 94 / 22%);
+}
+
+/* The sidebar is navy in both themes, so it also uses the dark colours. */
+:root.dark,
+.rail {
+  color-scheme: dark;
+  --page: #0d1433;
+  --panel: #141d45;
+  --soft: #1e2a5e;
+  --line: #2e3b75;
+  --ink: #f0f3ff;
+  --muted: #adb8e0;
+  --primary: #8fb1ff;
+  --accent: #c0a6ff;
+  --danger: #ff8ba0;
+  --success: #62deb0;
+  --shadow: rgb(0 3 20 / 60%);
+}
+
+:root.dark {
+  --frame: #060a1f;
+}
+
+@media (min-width: 64rem) {
+  :root {
+    font-size: 18px;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-frame font-sans text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line) transparent;
+  }
+}
+
+/* Only the main buttons use the brand gradient. */
+.brand-gradient {
+  background: linear-gradient(115deg, #2f5bff, #7a3cf0);
+}
+
+.frame-glow {
+  background-image: radial-gradient(34rem 26rem at 0 0, rgb(74 78 255 / 30%), transparent);
+}
+
+.markdown > * + * {
+  margin-top: 0.8rem;
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: 1.3rem;
+  list-style: disc;
+}
+
+.markdown ol {
+  list-style: decimal;
+}
+
+.markdown li + li {
+  margin-top: 0.5rem;
+}
+
+.markdown li::marker {
+  color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

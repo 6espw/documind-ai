@@ -1,0 +1,21 @@
+# Secrets and local data
+.env
+*.env
+backend/data/
+backend/data-gemini/
+
+# Dependencies, builds and caches
+.venv/
+node_modules/
+frontend/dist/
+.cache/
+.pytest_cache/
+.pytest-tmp/
+__pycache__/
+*.log
+*.tmp
+
+# Editor and system files
+.vscode/
+.idea/
+Thumbs.db

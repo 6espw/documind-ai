@@ -1,0 +1,1785 @@
+{
+  "date": "2026-12-01",
+  "llm": "offline",
+  "embeddings": "hashing",
+  "documents": 5,
+  "overall": {
+    "questions": 43,
+    "recall_at_1": 0.833,
+    "recall_at_3": 0.848,
+    "recall_at_5": 0.848,
+    "mrr_at_5": 0.848,
+    "citation_accuracy": 0.85,
+    "correct_citations": 17,
+    "total_citations": 20,
+    "answered_with_correct_citation": 0.515,
+    "correctly_declined": 0.7
+  },
+  "groups": {
+    "english": {
+      "questions": 11,
+      "recall_at_1": 0.955,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "citation_accuracy": 1.0,
+      "correct_citations": 6,
+      "total_citations": 6,
+      "answered_with_correct_citation": 0.545,
+      "correctly_declined": null
+    },
+    "greek": {
+      "questions": 8,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "citation_accuracy": 1.0,
+      "correct_citations": 6,
+      "total_citations": 6,
+      "answered_with_correct_citation": 0.75,
+      "correctly_declined": null
+    },
+    "paraphrase": {
+      "questions": 3,
+      "recall_at_1": 0.667,
+      "recall_at_3": 0.667,
+      "recall_at_5": 0.667,
+      "mrr_at_5": 0.667,
+      "citation_accuracy": null,
+      "correct_citations": 0,
+      "total_citations": 0,
+      "answered_with_correct_citation": 0.0,
+      "correctly_declined": null
+    },
+    "cross-language": {
+      "questions": 4,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0.0,
+      "citation_accuracy": null,
+      "correct_citations": 0,
+      "total_citations": 0,
+      "answered_with_correct_citation": 0.0,
+      "correctly_declined": null
+    },
+    "unanswerable": {
+      "questions": 6,
+      "recall_at_1": null,
+      "recall_at_3": null,
+      "recall_at_5": null,
+      "mrr_at_5": null,
+      "citation_accuracy": null,
+      "correct_citations": 0,
+      "total_citations": 0,
+      "answered_with_correct_citation": null,
+      "correctly_declined": 1.0
+    },
+    "held-out": {
+      "questions": 11,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "citation_accuracy": 0.625,
+      "correct_citations": 5,
+      "total_citations": 8,
+      "answered_with_correct_citation": 0.714,
+      "correctly_declined": 0.25
+    }
+  },
+  "questions": [
+    {
+      "group": "english",
+      "question": "How many days of annual leave do full-time employees receive?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "cited": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "answer": "Full-time employees receive 24 days of annual leave each year. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "When do unused leave days expire?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "Which days must teams be in the office?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "cited": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ]
+      ],
+      "answer": "Tuesday and Thursday are office days for all teams. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "What is the daily meal limit when travelling?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ]
+      ],
+      "cited": [
+        [
+          "northwind-handbook.pdf",
+          3
+        ]
+      ],
+      "answer": "The daily meal limit is 45 euros. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "How long must a password be?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "How accurate are the Helios sensor measurements?",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "At what height should I mount the sensor?",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ]
+      ],
+      "cited": [
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ]
+      ],
+      "answer": "Mount the sensor 1.5 metres above the floor and away from direct sunlight. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "How long does the battery last?",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "What does error E42 mean?",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ]
+      ],
+      "cited": [
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ]
+      ],
+      "answer": "Error code E42 means that the temperature probe is disconnected. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "When do standard orders arrive?",
+      "expected": [
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "cited": [
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ]
+      ],
+      "answer": "Standard orders arrive within eight business days. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "english",
+      "question": "What are the rules for remote work and expense claims?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 0.5,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Πόσο κοστίζει η ετήσια συνδρομή;",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ]
+      ],
+      "cited": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "answer": "Η ετήσια συνδρομή της βιβλιοθήκης κοστίζει 12 ευρώ. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Πόσα βιβλία μπορεί να δανειστεί ένα μέλος;",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ]
+      ],
+      "cited": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ]
+      ],
+      "answer": "Κάθε μέλος μπορεί να δανειστεί έως έξι βιβλία ταυτόχρονα. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Ποιες ώρες λειτουργούν οι αίθουσες μελέτης;",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Ποιο είναι το πρόστιμο για καθυστέρηση βιβλίου;",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ]
+      ],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "cited": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ]
+      ],
+      "answer": "Το πρόστιμο καθυστέρησης είναι 0,20 ευρώ ανά ημέρα για κάθε βιβλίο. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Είναι υποχρεωτικά τα προστατευτικά γυαλιά;",
+      "expected": [
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ]
+      ],
+      "cited": [
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ]
+      ],
+      "answer": "Τα προστατευτικά γυαλιά είναι υποχρεωτικά σε όλα τα πειράματα. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Πότε πρέπει να παραδοθεί η αναφορά του πειράματος;",
+      "expected": [
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Για πόση ώρα προθερμαίνεται ο παλμογράφος;",
+      "expected": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ]
+      ],
+      "cited": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "answer": "Ο παλμογράφος πρέπει να προθερμαίνεται για 20 λεπτά. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "greek",
+      "question": "Πόσο διαρκεί η εγγύηση του εξοπλισμού;",
+      "expected": [
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ]
+      ],
+      "cited": [
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ]
+      ],
+      "answer": "Η εγγύηση του εξοπλισμού διαρκεί 36 μήνες. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "paraphrase",
+      "question": "How much vacation do staff get?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "group": "paraphrase",
+      "question": "Can I work from home?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "paraphrase",
+      "question": "Μπορώ να φάω ένα σάντουιτς όσο κάνω πειράματα;",
+      "expected": [
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "cross-language",
+      "question": "How many books can a library member borrow?",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "group": "cross-language",
+      "question": "How long must the oscilloscope warm up?",
+      "expected": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "group": "cross-language",
+      "question": "Πόσες ημέρες την εβδομάδα επιτρέπεται η τηλεργασία;",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "group": "cross-language",
+      "question": "Πόσο διαρκεί η μπαταρία του αισθητήρα;",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "group": "unanswerable",
+      "question": "What is the capital of Australia?",
+      "expected": [],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true
+    },
+    {
+      "group": "unanswerable",
+      "question": "How much paid parental leave do employees receive?",
+      "expected": [],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true
+    },
+    {
+      "group": "unanswerable",
+      "question": "What is the price of the Helios H2 sensor?",
+      "expected": [],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true
+    },
+    {
+      "group": "unanswerable",
+      "question": "Who is the chief executive of Northwind?",
+      "expected": [],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true
+    },
+    {
+      "group": "unanswerable",
+      "question": "Ποιο είναι το τηλέφωνο της βιβλιοθήκης;",
+      "expected": [],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true
+    },
+    {
+      "group": "unanswerable",
+      "question": "Ποιος κέρδισε το Μουντιάλ το 2022;",
+      "expected": [],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "cited": [],
+      "answer": "Δεν βρήκα επαρκή στοιχεία στα επιλεγμένα έγγραφα για να απαντήσω σε αυτή την ερώτηση.",
+      "insufficient": true
+    },
+    {
+      "group": "held-out",
+      "question": "When must a lost device be reported?",
+      "expected": [
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ]
+      ],
+      "cited": [
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "answer": "Lost devices must be reported to the security desk within two hours. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "What is the wireless range indoors?",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          1
+        ]
+      ],
+      "cited": [
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ]
+      ],
+      "answer": "The wireless range is 40 metres indoors. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "How much does the sensor weigh?",
+      "expected": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "How quickly must damaged goods be reported?",
+      "expected": [
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "Πόσα χρόνια ισχύει η κάρτα μέλους;",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "northwind-handbook.pdf",
+          4
+        ]
+      ],
+      "cited": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "answer": "Η κάρτα μέλους ισχύει για δύο χρόνια. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "Πόσες ώρες διαρκεί μια κράτηση αίθουσας;",
+      "expected": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "cited": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "answer": "Κάθε κράτηση αίθουσας διαρκεί έως τρεις ώρες. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "Σε ποιον δηλώνεται μια βλάβη;",
+      "expected": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ]
+      ],
+      "cited": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "answer": "Κάθε βλάβη δηλώνεται στον υπεύθυνο του εργαστηρίου. [1]",
+      "insufficient": false,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "group": "held-out",
+      "question": "What is the weekend overtime rate?",
+      "expected": [],
+      "retrieved": [
+        [
+          "northwind-handbook.pdf",
+          1
+        ],
+        [
+          "northwind-handbook.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "cited": [],
+      "answer": "I could not find enough evidence in the selected documents to answer this question.",
+      "insufficient": true
+    },
+    {
+      "group": "held-out",
+      "question": "Does the sensor measure humidity?",
+      "expected": [],
+      "retrieved": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          2
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          4
+        ]
+      ],
+      "cited": [
+        [
+          "helios-sensor-manual.pdf",
+          1
+        ]
+      ],
+      "answer": "The sensor measures temperatures from minus 20 to 60 degrees Celsius. [1]",
+      "insufficient": false
+    },
+    {
+      "group": "held-out",
+      "question": "Πόσο κοστίζει η εκτύπωση στη βιβλιοθήκη;",
+      "expected": [],
+      "retrieved": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          4
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          2
+        ],
+        [
+          "kanonismos-vivliothikis.pdf",
+          3
+        ],
+        [
+          "helios-sensor-manual.pdf",
+          3
+        ]
+      ],
+      "cited": [
+        [
+          "kanonismos-vivliothikis.pdf",
+          1
+        ]
+      ],
+      "answer": "Η ετήσια συνδρομή της βιβλιοθήκης κοστίζει 12 ευρώ. [1]",
+      "insufficient": false
+    },
+    {
+      "group": "held-out",
+      "question": "Ποιος είναι ο υπεύθυνος του εργαστηρίου;",
+      "expected": [],
+      "retrieved": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          1
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          2
+        ],
+        [
+          "odigos-ergastiriou.pdf",
+          2
+        ],
+        [
+          "supplier-notice-untrusted.pdf",
+          1
+        ]
+      ],
+      "cited": [
+        [
+          "odigos-ergastiriou.pdf",
+          3
+        ]
+      ],
+      "answer": "Κάθε βλάβη δηλώνεται στον υπεύθυνο του εργαστηρίου. [1]",
+      "insufficient": false
+    }
+  ]
+}
